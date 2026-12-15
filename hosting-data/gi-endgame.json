@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-14T06:28:54Z",
+  "updatedAt": "2026-12-15T05:06:09Z",
   "windows": {
     "abyss": {
       "start": "2026-11-16T04:00",
       "end": "2026-12-16T04:00"
     },
     "theater": {
-      "start": "2026-11-01T04:00",
-      "end": "2026-12-01T04:00"
+      "start": "2026-12-01T04:00",
+      "end": "2027-01-01T04:00"
     },
     "onslaught": {
       "start": "2026-11-11T04:00",
@@ -458,69 +458,28 @@
     }
   ],
   "theater": {
-    "title": "Saison 29 — éléments : Hydro, Electro, Geo",
-    "period": "1 novembre — 1 décembre",
+    "title": "Сезон 30 — стихии: Пиро, Гидро, Гео",
+    "period": "1 décembre — 1 janvier",
     "elements": [
+      "Pyro",
       "Hydro",
-      "Électro",
       "Géo"
     ],
     "opening": [
-      "Yelan",
-      "Aino",
-      "Flins",
-      "Fischl",
-      "Zhongli",
-      "Kachina"
+      "Arlecchino",
+      "Bennett",
+      "Furina",
+      "Xingqiu",
+      "Navia",
+      "Illuga"
     ],
     "guests": [
-      "Qiqi",
-      "Odette",
-      "Vesna",
-      "Jahoda"
+      "Chasca",
+      "Varesa",
+      "Kinich",
+      "Iansan"
     ],
-    "bosses": [
-      {
-        "name": "Acte 3",
-        "enemies": [
-          {
-            "name": "Jadeplume Terrorshroom",
-            "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Fungus_Raptor.png",
-            "art": ""
-          }
-        ]
-      },
-      {
-        "name": "Acte 6",
-        "enemies": [
-          {
-            "name": "Lord of the Hidden Depths",
-            "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Lloigor_Primo.png",
-            "art": ""
-          }
-        ]
-      },
-      {
-        "name": "Acte 8",
-        "enemies": [
-          {
-            "name": "Battle-Hardened Samachurl",
-            "icon": "",
-            "art": ""
-          }
-        ]
-      },
-      {
-        "name": "Acte 10",
-        "enemies": [
-          {
-            "name": "Radiant Moonfly",
-            "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Magbeast_Pergesa.png",
-            "art": ""
-          }
-        ]
-      }
-    ]
+    "bosses": []
   },
   "onslaught": {
     "title": "Version 7.2 · rotation publiée",
@@ -1574,9 +1533,38 @@
         "kind": "abyss",
         "published": true,
         "source": "https://genshinflex.com/en/abyss/history/"
+      },
+      {
+        "title": "Сезон 30 — стихии: Пиро, Гидро, Гео",
+        "period": "1 décembre — 1 janvier",
+        "elements": [
+          "Pyro",
+          "Hydro",
+          "Géo"
+        ],
+        "opening": [
+          "Arlecchino",
+          "Bennett",
+          "Furina",
+          "Xingqiu",
+          "Navia",
+          "Illuga"
+        ],
+        "guests": [
+          "Chasca",
+          "Varesa",
+          "Kinich",
+          "Iansan"
+        ],
+        "bosses": [],
+        "start": "2026-12-01T04:00",
+        "end": "2027-01-01T04:00",
+        "kind": "theater",
+        "published": true,
+        "source": "https://genshinflex.com/en/theater/history/"
       }
     ],
-    "checkedAt": 1797229735.1942399
+    "checkedAt": 1797311169.8271832
   },
   "feedMode": "published-public-data"
 }
