@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:02:03Z",
+  "updatedAt": "2026-12-18T20:33:15Z",
   "windows": {
     "abyss": {
       "start": "2026-12-16T04:00",
@@ -10,11 +10,11 @@
       "end": "2027-01-01T04:00"
     },
     "onslaught": {
-      "start": "2026-11-11T04:00",
-      "end": "2026-12-15T04:00"
+      "start": "2026-12-23T04:00",
+      "end": "2027-01-26T04:00"
     }
   },
-  "blessing": "Blessing of the Abyss: Supraconduction and Stellar-Conduct grant a stack; at 3 stacks a shockwave deals True DMG (at most once every 4s)",
+  "blessing": "Blessing of the Abyss: Stellar-Conduct and Stellar Swirl grant a stack; at 6 stacks a shockwave deals True DMG (at most once every 6s)",
   "sources": {
     "abyss": "Genshin Impact Wiki · cycle daté",
     "theater": "GenshinFlex · saison active",
@@ -523,58 +523,60 @@
     ]
   },
   "onslaught": {
-    "title": "Version 7.2 · rotation publiée",
-    "period": "11 novembre — 15 décembre",
-    "endAt": "2026-12-15T04:00",
+    "title": "Version 7.3 · rotation publiée",
+    "period": "23 décembre — 26 janvier",
+    "endAt": "2027-01-26T04:00",
     "elements": [
-      "Electro",
-      "Hydro",
-      "Geo"
+      "Stellar Glimmer",
+      "Pyro",
+      "Anemo"
     ],
     "bosses": [
       {
         "stage": "1",
-        "name": "Wavebinder",
+        "name": "Chimeric Shellspinner",
         "enemies": [
           {
-            "name": "Wavebinder",
-            "icon": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/8a63b0ca78d1dd0315bc29e66c1d3c56_1603992222483436066.png",
-            "art": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/8a63b0ca78d1dd0315bc29e66c1d3c56_1603992222483436066.png"
+            "name": "Chimeric Shellspinner",
+            "icon": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/12/14/7a60af35edb0e2081b731c6e8d40e6c2_2960222925464536527.png",
+            "art": ""
           }
         ],
         "advantages": [
           "Stellar Glimmer",
-          "Electro"
+          "Frequent hits"
         ]
       },
       {
         "stage": "2",
-        "name": "Emperor of Fire and Iron",
+        "name": "Guardian Blade of Drifting Snow",
         "enemies": [
           {
-            "name": "Emperor of Fire and Iron",
-            "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_HermitCrab_Primo.png",
-            "art": ""
+            "name": "Guardian Blade of Drifting Snow",
+            "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Snegurochka_Contessa_02.png",
+            "art": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/09/18/c9318379b2358dd23cdb5eb899d57cf8_8451714367984983971.png"
           }
         ],
         "advantages": [
-          "Hydro",
-          "Pyro — weak"
+          "Stellar Glimmer",
+          "Electro",
+          "Anemo",
+          "Pyro"
         ]
       },
       {
         "stage": "3",
-        "name": "Radiant Moongecko",
+        "name": "Battle-Hardened Glacial Wolf",
         "enemies": [
           {
-            "name": "Radiant Moongecko",
-            "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Magbeast_Gecko.png",
+            "name": "\"The Homesick Lone Wolf\" · battle-hardened",
+            "icon": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/12/4fbbc59c5dfe7ef35d2e9dff337e9bdd_788468978232671739.png",
             "art": ""
           }
         ],
         "advantages": [
-          "Geo",
-          "Healers"
+          "Pyro Swirl",
+          "Electro Swirl"
         ]
       }
     ]
@@ -2082,15 +2084,79 @@
             ]
           }
         ],
-        "blessing": "Blessing of the Abyss: Supraconduction and Stellar-Conduct grant a stack; at 3 stacks a shockwave deals True DMG (at most once every 4s)",
+        "blessing": "Blessing of the Abyss: Stellar-Conduct and Stellar Swirl grant a stack; at 6 stacks a shockwave deals True DMG (at most once every 6s)",
         "start": "2026-12-16T04:00",
         "end": "2027-01-16T04:00",
         "kind": "abyss",
         "published": true,
         "source": "https://genshinflex.com/en/abyss/history/"
+      },
+      {
+        "title": "Version 7.3 · rotation publiée",
+        "period": "23 décembre — 26 janvier",
+        "endAt": "2027-01-26T04:00",
+        "elements": [
+          "Stellar Glimmer",
+          "Pyro",
+          "Anemo"
+        ],
+        "bosses": [
+          {
+            "stage": "1",
+            "name": "Chimeric Shellspinner",
+            "enemies": [
+              {
+                "name": "Chimeric Shellspinner",
+                "icon": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/12/14/7a60af35edb0e2081b731c6e8d40e6c2_2960222925464536527.png",
+                "art": ""
+              }
+            ],
+            "advantages": [
+              "Stellar Glimmer",
+              "Frequent hits"
+            ]
+          },
+          {
+            "stage": "2",
+            "name": "Guardian Blade of Drifting Snow",
+            "enemies": [
+              {
+                "name": "Guardian Blade of Drifting Snow",
+                "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Snegurochka_Contessa_02.png",
+                "art": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/09/18/c9318379b2358dd23cdb5eb899d57cf8_8451714367984983971.png"
+              }
+            ],
+            "advantages": [
+              "Stellar Glimmer",
+              "Electro",
+              "Anemo",
+              "Pyro"
+            ]
+          },
+          {
+            "stage": "3",
+            "name": "Battle-Hardened Glacial Wolf",
+            "enemies": [
+              {
+                "name": "\"The Homesick Lone Wolf\" · battle-hardened",
+                "icon": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/12/4fbbc59c5dfe7ef35d2e9dff337e9bdd_788468978232671739.png",
+                "art": ""
+              }
+            ],
+            "advantages": [
+              "Pyro Swirl",
+              "Electro Swirl"
+            ]
+          }
+        ],
+        "start": "2026-12-23T04:00",
+        "end": "2027-01-26T04:00",
+        "kind": "onslaught",
+        "published": true,
+        "source": "https://genshinflex.com/en/onslaught/history/"
       }
     ],
-    "checkedAt": 1797606124.1605544
+    "checkedAt": 1797625996.692794
   },
   "feedMode": "published-public-data"
 }
