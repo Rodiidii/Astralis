@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:06:38Z",
+  "updatedAt": "2026-12-20T23:34:55Z",
   "windows": {
     "abyss": {
       "start": "2026-12-16T04:00",
@@ -246,44 +246,54 @@
     {
       "floor": "11",
       "levels": "88–92",
-      "disorder": "All party members receive a 60% Cryo DMG Bonus. · All characters in the party gain a 60% Anemo DMG Bonus. · <!--",
+      "disorder": "All party members receive a 60% Cryo DMG Bonus. · All characters in the party gain a 60% Anemo DMG Bonus.",
       "chambers": [
         {
           "name": "Salle 11-1",
           "level": "88",
-          "target": "Remaining challenge time longer than (60/180/300) sec.",
+          "target": "Target defense progress greater than (20/40/60)%.",
           "halves": [
             {
               "name": "1re moitié",
               "enemies": [
                 {
-                  "name": "Voywolf Hunter",
-                  "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Volkodlak_Greyhound.png",
+                  "name": "Voywolf Hunter*?",
+                  "icon": "",
                   "art": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/0cdd7a508b59687f1b6f1a20322f6f04_4141787370011065068.png"
                 },
                 {
-                  "name": "Fanged Zealot",
-                  "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Volkodlak_Mammoth.png",
+                  "name": "Fanged Zealot*?",
+                  "icon": "",
                   "art": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/e3468a9e1636821bb33c6da286f628f9_1530522583899700606.png"
-                },
-                {
-                  "name": "Ruin Drake: Earthguard",
-                  "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Gargoyle.png",
-                  "art": ""
                 }
               ],
-              "note": "Second Half: Initially spawns four Fishers of Hidden Depths, more spawn as the previous are defeated."
+              "note": ""
             },
             {
               "name": "2e moitié",
               "enemies": [
                 {
-                  "name": "Fisher of Hidden Depths ×12",
-                  "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Lloigor_Sub.png",
+                  "name": "Oprichniki Fireblade Shock Trooper*?",
+                  "icon": "",
+                  "art": ""
+                },
+                {
+                  "name": "Oprichniki Thunderblitz Gvardiya*?",
+                  "icon": "",
+                  "art": ""
+                },
+                {
+                  "name": "Oprichniki Line Trooper*?",
+                  "icon": "",
+                  "art": ""
+                },
+                {
+                  "name": "Oprichniki Grenadier*?",
+                  "icon": "",
                   "art": ""
                 }
               ],
-              "note": "Second Half: Initially spawns four Fishers of Hidden Depths, more spawn as the previous are defeated."
+              "note": ""
             }
           ]
         },
@@ -296,24 +306,9 @@
               "name": "1re moitié",
               "enemies": [
                 {
-                  "name": "Juvenile Tree Segment ×2",
-                  "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Leshy_Normal_01.png",
-                  "art": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/9d3779c3e2f06a271019979766bde52f_3764250878761053282.png"
-                },
-                {
-                  "name": "Rugged Elder Leshy",
-                  "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Leshy_Mature_01.png",
-                  "art": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/3969f8c058e5115e4995fdea42baa255_3888623288429584434.png"
-                },
-                {
-                  "name": "Chimeric Crocohoof ×2",
+                  "name": "Gleaming Charge: Frostnight Scion*?",
                   "icon": "",
-                  "art": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/552c1cc80b774d37ff5c206dcc30c855_1299705295727038371.png"
-                },
-                {
-                  "name": "Chimeric Skorp",
-                  "icon": "",
-                  "art": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/2883407189a9f5a3f44fe301fdccdce9_8571891151413954758.png"
+                  "art": ""
                 }
               ],
               "note": ""
@@ -322,8 +317,13 @@
               "name": "2e moitié",
               "enemies": [
                 {
-                  "name": "Radiant Glacial Wolf",
-                  "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Magbeast_Steppenwolf.png",
+                  "name": "Consecrated Horned Crocodile*?",
+                  "icon": "",
+                  "art": ""
+                },
+                {
+                  "name": "Consecrated Scorpion*?",
+                  "icon": "",
                   "art": ""
                 }
               ],
@@ -340,23 +340,33 @@
               "name": "1re moitié",
               "enemies": [
                 {
-                  "name": "Icebound Reflection ×12",
+                  "name": "Construction Specialist Mek - Pneuma*?",
                   "icon": "",
-                  "art": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/6538f03b0a11d19c20b5e7d596612479_3847928969481564958.png"
+                  "art": ""
+                },
+                {
+                  "name": "Ruin Drake: Earthguard*?",
+                  "icon": "",
+                  "art": ""
                 }
               ],
-              "note": "First Half: Initially spawns four Icebound Reflections, more spawn as the previous are defeated."
+              "note": ""
             },
             {
               "name": "2e moitié",
               "enemies": [
                 {
-                  "name": "Wilderness Hunter",
-                  "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_WildHunt_Elite.png",
+                  "name": "Veteran Tainted Water-Splitting Phantasm*?",
+                  "icon": "",
+                  "art": ""
+                },
+                {
+                  "name": "Veteran Tainted Water-Spouting Phantasm*?",
+                  "icon": "",
                   "art": ""
                 }
               ],
-              "note": "First Half: Initially spawns four Icebound Reflections, more spawn as the previous are defeated."
+              "note": ""
             }
           ]
         }
@@ -1873,44 +1883,54 @@
           {
             "floor": "11",
             "levels": "88–92",
-            "disorder": "All party members receive a 60% Cryo DMG Bonus. · All characters in the party gain a 60% Anemo DMG Bonus. · <!--",
+            "disorder": "All party members receive a 60% Cryo DMG Bonus. · All characters in the party gain a 60% Anemo DMG Bonus.",
             "chambers": [
               {
                 "name": "Salle 11-1",
                 "level": "88",
-                "target": "Remaining challenge time longer than (60/180/300) sec.",
+                "target": "Target defense progress greater than (20/40/60)%.",
                 "halves": [
                   {
                     "name": "1re moitié",
                     "enemies": [
                       {
-                        "name": "Voywolf Hunter",
-                        "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Volkodlak_Greyhound.png",
+                        "name": "Voywolf Hunter*?",
+                        "icon": "",
                         "art": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/0cdd7a508b59687f1b6f1a20322f6f04_4141787370011065068.png"
                       },
                       {
-                        "name": "Fanged Zealot",
-                        "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Volkodlak_Mammoth.png",
+                        "name": "Fanged Zealot*?",
+                        "icon": "",
                         "art": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/e3468a9e1636821bb33c6da286f628f9_1530522583899700606.png"
-                      },
-                      {
-                        "name": "Ruin Drake: Earthguard",
-                        "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Gargoyle.png",
-                        "art": ""
                       }
                     ],
-                    "note": "Second Half: Initially spawns four Fishers of Hidden Depths, more spawn as the previous are defeated."
+                    "note": ""
                   },
                   {
                     "name": "2e moitié",
                     "enemies": [
                       {
-                        "name": "Fisher of Hidden Depths ×12",
-                        "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Lloigor_Sub.png",
+                        "name": "Oprichniki Fireblade Shock Trooper*?",
+                        "icon": "",
+                        "art": ""
+                      },
+                      {
+                        "name": "Oprichniki Thunderblitz Gvardiya*?",
+                        "icon": "",
+                        "art": ""
+                      },
+                      {
+                        "name": "Oprichniki Line Trooper*?",
+                        "icon": "",
+                        "art": ""
+                      },
+                      {
+                        "name": "Oprichniki Grenadier*?",
+                        "icon": "",
                         "art": ""
                       }
                     ],
-                    "note": "Second Half: Initially spawns four Fishers of Hidden Depths, more spawn as the previous are defeated."
+                    "note": ""
                   }
                 ]
               },
@@ -1923,24 +1943,9 @@
                     "name": "1re moitié",
                     "enemies": [
                       {
-                        "name": "Juvenile Tree Segment ×2",
-                        "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Leshy_Normal_01.png",
-                        "art": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/9d3779c3e2f06a271019979766bde52f_3764250878761053282.png"
-                      },
-                      {
-                        "name": "Rugged Elder Leshy",
-                        "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Leshy_Mature_01.png",
-                        "art": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/03/3969f8c058e5115e4995fdea42baa255_3888623288429584434.png"
-                      },
-                      {
-                        "name": "Chimeric Crocohoof ×2",
+                        "name": "Gleaming Charge: Frostnight Scion*?",
                         "icon": "",
-                        "art": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/552c1cc80b774d37ff5c206dcc30c855_1299705295727038371.png"
-                      },
-                      {
-                        "name": "Chimeric Skorp",
-                        "icon": "",
-                        "art": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/2883407189a9f5a3f44fe301fdccdce9_8571891151413954758.png"
+                        "art": ""
                       }
                     ],
                     "note": ""
@@ -1949,8 +1954,13 @@
                     "name": "2e moitié",
                     "enemies": [
                       {
-                        "name": "Radiant Glacial Wolf",
-                        "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Magbeast_Steppenwolf.png",
+                        "name": "Consecrated Horned Crocodile*?",
+                        "icon": "",
+                        "art": ""
+                      },
+                      {
+                        "name": "Consecrated Scorpion*?",
+                        "icon": "",
                         "art": ""
                       }
                     ],
@@ -1967,23 +1977,33 @@
                     "name": "1re moitié",
                     "enemies": [
                       {
-                        "name": "Icebound Reflection ×12",
+                        "name": "Construction Specialist Mek - Pneuma*?",
                         "icon": "",
-                        "art": "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/10/30/6538f03b0a11d19c20b5e7d596612479_3847928969481564958.png"
+                        "art": ""
+                      },
+                      {
+                        "name": "Ruin Drake: Earthguard*?",
+                        "icon": "",
+                        "art": ""
                       }
                     ],
-                    "note": "First Half: Initially spawns four Icebound Reflections, more spawn as the previous are defeated."
+                    "note": ""
                   },
                   {
                     "name": "2e moitié",
                     "enemies": [
                       {
-                        "name": "Wilderness Hunter",
-                        "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_WildHunt_Elite.png",
+                        "name": "Veteran Tainted Water-Splitting Phantasm*?",
+                        "icon": "",
+                        "art": ""
+                      },
+                      {
+                        "name": "Veteran Tainted Water-Spouting Phantasm*?",
+                        "icon": "",
                         "art": ""
                       }
                     ],
-                    "note": "First Half: Initially spawns four Icebound Reflections, more spawn as the previous are defeated."
+                    "note": ""
                   }
                 ]
               }
@@ -2156,7 +2176,7 @@
         "source": "https://genshinflex.com/en/onslaught/history/"
       }
     ],
-    "checkedAt": 1797797199.2673721
+    "checkedAt": 1797809695.688584
   },
   "feedMode": "published-public-data"
 }
