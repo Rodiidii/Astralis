@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-30T16:40:20Z",
+  "updatedAt": "2026-12-30T22:06:30Z",
   "windows": {
     "abyss": {
       "start": "2026-12-16T04:00",
       "end": "2027-01-16T04:00"
     },
     "theater": {
-      "start": "2026-12-01T04:00",
-      "end": "2027-01-01T04:00"
+      "start": "2027-01-01T04:00",
+      "end": "2027-02-01T04:00"
     },
     "onslaught": {
       "start": "2026-12-23T04:00",
@@ -468,69 +468,28 @@
     }
   ],
   "theater": {
-    "title": "Saison 30 — éléments : Pyro, Hydro, Geo",
-    "period": "1 décembre — 1 janvier",
+    "title": "Saison 31 — éléments : Electro, Cryo, Anémo",
+    "period": "1 janvier — 1 février",
     "elements": [
-      "Pyro",
-      "Hydro",
-      "Géo"
+      "Électro",
+      "Cryo",
+      "Anémo"
     ],
     "opening": [
-      "Arlecchino",
-      "Bennett",
-      "Furina",
-      "Xingqiu",
-      "Navia",
-      "Illuga"
+      "Yae Miko",
+      "Beidou",
+      "Sandrone",
+      "Charlotte",
+      "Yumemizuki Mizuki",
+      "Jahoda"
     ],
     "guests": [
-      "Chasca",
-      "Varesa",
-      "Kinich",
-      "Iansan"
+      "Nicole",
+      "Durin",
+      "Xilonen",
+      "Aino"
     ],
-    "bosses": [
-      {
-        "name": "Acte 3",
-        "enemies": [
-          {
-            "name": "Experimental Field Generator",
-            "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_MachinaIustitia_Gravitas.png",
-            "art": ""
-          }
-        ]
-      },
-      {
-        "name": "Acte 6",
-        "enemies": [
-          {
-            "name": "a veteran Automated Supercomputing Field Generator",
-            "icon": "",
-            "art": ""
-          }
-        ]
-      },
-      {
-        "name": "Acte 8",
-        "enemies": [
-          {
-            "name": "Radiant Moongecko",
-            "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Magbeast_Gecko.png",
-            "art": ""
-          }
-        ]
-      },
-      {
-        "name": "Acte 10",
-        "enemies": [
-          {
-            "name": "Gluttonous Yumkasaur Mountain King",
-            "icon": "https://gi.yatta.moe/assets/UI/monster/UI_MonsterIcon_Natsaurus_Hookwalker_Primo.png",
-            "art": ""
-          }
-        ]
-      }
-    ]
+    "bosses": []
   },
   "onslaught": {
     "title": "Version 7.3 · rotation publiée",
@@ -2174,9 +2133,38 @@
         "kind": "onslaught",
         "published": true,
         "source": "https://genshinflex.com/en/onslaught/history/"
+      },
+      {
+        "title": "Saison 31 — éléments : Electro, Cryo, Anémo",
+        "period": "1 janvier — 1 février",
+        "elements": [
+          "Électro",
+          "Cryo",
+          "Anémo"
+        ],
+        "opening": [
+          "Yae Miko",
+          "Beidou",
+          "Sandrone",
+          "Charlotte",
+          "Yumemizuki Mizuki",
+          "Jahoda"
+        ],
+        "guests": [
+          "Nicole",
+          "Durin",
+          "Xilonen",
+          "Aino"
+        ],
+        "bosses": [],
+        "start": "2027-01-01T04:00",
+        "end": "2027-02-01T04:00",
+        "kind": "theater",
+        "published": true,
+        "source": "https://genshinflex.com/en/theater/history/"
       }
     ],
-    "checkedAt": 1798648820.8761067
+    "checkedAt": 1798668391.6494849
   },
   "feedMode": "published-public-data"
 }
